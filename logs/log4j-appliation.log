@@ -1,0 +1,993 @@
+2025-03-21 11:57:16 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : Surefire test
+2025-03-21 11:57:22 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser opened
+2025-03-21 11:57:22 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 11:57:23 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 11:57:23 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 11:57:23 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-21 11:57:23 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-21 11:57:23 [main] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-21 11:57:23 [main] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 11:57:24 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 11:57:26 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser opened
+2025-03-21 11:57:26 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 11:57:27 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 11:57:27 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 11:57:27 [main] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 11:57:27 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 11:57:27 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : Surefire test
+2025-03-21 12:30:53 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : Default test
+2025-03-21 12:31:01 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser opened
+2025-03-21 12:31:01 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 12:31:02 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 12:31:02 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 12:31:03 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-21 12:31:03 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-21 12:31:03 [main] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-21 12:31:03 [main] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 12:31:03 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 12:31:05 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser opened
+2025-03-21 12:31:05 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 12:31:06 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 12:31:06 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 12:31:06 [main] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 12:31:06 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 12:31:06 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : Default test
+2025-03-21 13:02:23 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : Surefire test
+2025-03-21 13:02:30 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser opened
+2025-03-21 13:02:30 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 13:02:31 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 13:02:31 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:02:31 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-21 13:02:31 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : SwagLabs
+2025-03-21 13:02:31 [main] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:02:32 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 13:02:34 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser opened
+2025-03-21 13:02:34 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 13:02:35 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 13:02:35 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:02:35 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-21 13:02:35 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-21 13:02:35 [main] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-21 13:02:35 [main] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:02:35 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 13:02:36 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : Surefire test
+2025-03-21 13:05:24 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : Surefire test
+2025-03-21 13:05:31 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser opened
+2025-03-21 13:05:31 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 13:05:32 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 13:05:32 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:05:32 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-21 13:05:32 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-21 13:05:32 [main] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-21 13:05:32 [main] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:05:32 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 13:05:34 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser opened
+2025-03-21 13:05:34 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 13:05:36 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 13:05:36 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:05:36 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-21 13:05:36 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-21 13:05:36 [main] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-21 13:05:36 [main] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:05:36 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 13:05:36 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : Surefire test
+2025-03-21 13:17:35 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : Surefire test
+2025-03-21 13:17:40 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser opened
+2025-03-21 13:17:40 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 13:17:41 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 13:17:41 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:17:41 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-21 13:17:41 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-21 13:17:41 [main] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-21 13:17:41 [main] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:17:42 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 13:17:44 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser opened
+2025-03-21 13:17:44 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 13:17:45 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 13:17:45 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:17:45 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-21 13:17:45 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-21 13:17:45 [main] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-21 13:17:45 [main] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:17:45 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 13:17:45 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : Surefire test
+2025-03-21 13:24:39 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : Surefire test
+2025-03-21 13:24:39 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:24:39 [main] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:24:39 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:24:39 [main] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:24:40 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : Surefire test
+2025-03-21 13:25:51 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : Surefire test
+2025-03-21 13:25:52 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:25:52 [main] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:25:52 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:25:52 [main] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:25:53 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : Surefire test
+2025-03-21 13:34:02 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : ChromeTest
+2025-03-21 13:34:12 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 13:34:12 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 13:34:12 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 13:34:12 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 13:34:13 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 13:34:13 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:34:13 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 13:34:13 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:34:13 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-21 13:34:13 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-21 13:34:13 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-21 13:34:13 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:34:13 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-21 13:34:13 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-21 13:34:13 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-21 13:34:13 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:34:14 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 13:34:14 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : ChromeTest
+2025-03-21 13:34:15 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : FirefoxTest
+2025-03-21 13:34:15 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - provide the currect browsername
+2025-03-21 13:34:15 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-21 13:34:15 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:34:15 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - provide the currect browsername
+2025-03-21 13:34:15 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-21 13:34:15 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:34:15 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:34:15 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:34:16 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : FirefoxTest
+2025-03-21 13:34:16 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : EdgeTest
+2025-03-21 13:34:16 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - provide the currect browsername
+2025-03-21 13:34:16 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - provide the currect browsername
+2025-03-21 13:34:16 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-21 13:34:16 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-21 13:34:16 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:34:16 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:34:16 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:34:16 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:34:16 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : EdgeTest
+2025-03-21 13:36:35 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : ChromeTest
+2025-03-21 13:36:42 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 13:36:42 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 13:36:42 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 13:36:42 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 13:36:44 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 13:36:44 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:36:44 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 13:36:44 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:36:44 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-21 13:36:44 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-21 13:36:44 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-21 13:36:44 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:36:44 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-21 13:36:44 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-21 13:36:44 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-21 13:36:44 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:36:45 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 13:36:45 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : ChromeTest
+2025-03-21 13:36:46 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : FirefoxTest
+2025-03-21 13:36:46 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - provide the currect browsername
+2025-03-21 13:36:46 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - provide the currect browsername
+2025-03-21 13:36:46 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-21 13:36:46 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-21 13:36:46 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:36:47 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:36:47 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:36:47 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:36:47 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : FirefoxTest
+2025-03-21 13:36:47 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : EdgeTest
+2025-03-21 13:36:47 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - provide the currect browsername
+2025-03-21 13:36:47 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-21 13:36:47 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:36:47 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:36:47 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - provide the currect browsername
+2025-03-21 13:36:47 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-21 13:36:47 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:36:47 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:36:47 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : EdgeTest
+2025-03-21 13:38:03 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : ChromeTest
+2025-03-21 13:38:10 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 13:38:10 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 13:38:10 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 13:38:10 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 13:38:11 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 13:38:11 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:38:11 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 13:38:11 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:38:12 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-21 13:38:12 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-21 13:38:12 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-21 13:38:12 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:38:12 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-21 13:38:12 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-21 13:38:12 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-21 13:38:12 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:38:13 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 13:38:13 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : ChromeTest
+2025-03-21 13:38:14 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : FirefoxTest
+2025-03-21 13:38:14 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - provide the currect browsername
+2025-03-21 13:38:14 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-21 13:38:14 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - provide the currect browsername
+2025-03-21 13:38:14 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-21 13:38:14 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:38:14 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:38:14 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:38:14 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:38:14 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : FirefoxTest
+2025-03-21 13:38:15 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : EdgeTest
+2025-03-21 13:38:15 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - provide the currect browsername
+2025-03-21 13:38:15 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-21 13:38:15 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:38:15 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - provide the currect browsername
+2025-03-21 13:38:15 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-21 13:38:15 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:38:15 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:38:15 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:38:15 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : EdgeTest
+2025-03-21 13:40:40 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : ChromeTest
+2025-03-21 13:40:47 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 13:40:47 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 13:40:47 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 13:40:47 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 13:40:48 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 13:40:48 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:40:48 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 13:40:48 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:40:48 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-21 13:40:48 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-21 13:40:48 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-21 13:40:48 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:40:48 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-21 13:40:48 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-21 13:40:48 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-21 13:40:48 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:40:49 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 13:40:49 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : ChromeTest
+2025-03-21 13:40:51 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : FirefoxTest
+2025-03-21 13:40:51 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - provide the currect browsername
+2025-03-21 13:40:51 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-21 13:40:51 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - provide the currect browsername
+2025-03-21 13:40:51 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-21 13:40:51 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:40:51 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:40:51 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:40:51 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:40:51 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : FirefoxTest
+2025-03-21 13:40:51 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : EdgeTest
+2025-03-21 13:40:51 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - provide the currect browsername
+2025-03-21 13:40:51 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-21 13:40:51 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - provide the currect browsername
+2025-03-21 13:40:51 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-21 13:40:51 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:40:51 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:40:51 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:40:51 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:40:51 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : EdgeTest
+2025-03-21 13:42:14 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : ChromeTest
+2025-03-21 13:42:22 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 13:42:22 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 13:42:22 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 13:42:22 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 13:42:22 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 13:42:22 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:42:23 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 13:42:23 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:42:23 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-21 13:42:23 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-21 13:42:23 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-21 13:42:23 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-21 13:42:23 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:42:23 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-21 13:42:23 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-21 13:42:23 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:42:24 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 13:42:24 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : ChromeTest
+2025-03-21 13:42:25 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : FirefoxTest
+2025-03-21 13:42:27 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:42:28 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:42:38 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-21 13:42:38 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 13:42:39 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 13:42:39 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:42:39 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-21 13:42:39 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-21 13:42:39 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-21 13:42:39 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:42:43 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 13:42:43 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : FirefoxTest
+2025-03-21 13:42:44 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : EdgeTest
+2025-03-21 13:43:24 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-21 13:43:24 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 13:43:25 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 13:43:25 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:43:26 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-21 13:43:26 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-21 13:43:26 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-21 13:43:26 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 13:43:27 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 13:43:40 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-21 13:43:40 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 13:43:41 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 13:43:41 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:43:41 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-21 13:43:41 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-21 13:43:41 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-21 13:43:41 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 13:43:42 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 13:43:42 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : EdgeTest
+2025-03-21 21:29:41 [main] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 21:29:41 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 21:29:43 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 21:29:43 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 21:39:27 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : Surefire test
+2025-03-21 21:39:33 [main] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 21:39:34 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 21:39:35 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 21:39:35 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 21:39:35 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-21 21:39:35 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : SwagLabs
+2025-03-21 21:39:35 [main] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 21:39:35 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 21:39:37 [main] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 21:39:38 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 21:39:39 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 21:39:39 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 21:39:39 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-21 21:39:39 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-21 21:39:39 [main] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-21 21:39:39 [main] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 21:39:39 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 21:39:39 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : Surefire test
+2025-03-21 21:44:42 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : Surefire test
+2025-03-21 21:44:46 [main] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 21:44:47 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 21:44:47 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 21:44:47 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 21:44:48 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-21 21:44:48 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : SwagLabs
+2025-03-21 21:44:48 [main] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 21:44:48 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 21:44:51 [main] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 21:44:51 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 21:44:52 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 21:44:52 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 21:44:52 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-21 21:44:52 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-21 21:44:52 [main] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-21 21:44:52 [main] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 21:44:52 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 21:44:52 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : Surefire test
+2025-03-21 21:57:19 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : Surefire test
+2025-03-21 21:57:25 [main] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 21:57:25 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 21:57:26 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 21:57:26 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 21:57:26 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-21 21:57:26 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : SwagLabs
+2025-03-21 21:57:26 [main] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 21:57:28 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 21:57:30 [main] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 21:57:30 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 21:57:31 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 21:57:31 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 21:57:31 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-21 21:57:31 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-21 21:57:31 [main] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-21 21:57:31 [main] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 21:57:32 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 21:57:32 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : Surefire test
+2025-03-21 22:06:55 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : Surefire test
+2025-03-21 22:07:01 [main] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 22:07:01 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 22:07:02 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 22:07:02 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 22:07:02 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-21 22:07:02 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : SwagLabs
+2025-03-21 22:07:02 [main] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 22:07:03 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 22:07:06 [main] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 22:07:06 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 22:07:06 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 22:07:06 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 22:07:06 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-21 22:07:06 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-21 22:07:06 [main] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-21 22:07:06 [main] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 22:07:07 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 22:07:07 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : Surefire test
+2025-03-21 22:18:48 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : Surefire test
+2025-03-21 22:18:54 [main] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 22:18:54 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 22:18:56 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 22:18:56 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 22:18:56 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-21 22:18:56 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : SwagLabs
+2025-03-21 22:18:56 [main] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 22:18:57 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 22:18:59 [main] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 22:18:59 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 22:19:00 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 22:19:00 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 22:19:00 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-21 22:19:00 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-21 22:19:00 [main] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-21 22:19:00 [main] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 22:19:01 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 22:19:01 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : Surefire test
+2025-03-21 22:22:43 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : Surefire test
+2025-03-21 22:22:49 [main] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 22:22:49 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 22:22:50 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 22:22:50 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 22:22:51 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-21 22:22:51 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : SwagLabs
+2025-03-21 22:22:51 [main] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 22:22:52 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 22:22:54 [main] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 22:22:54 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 22:22:55 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 22:22:55 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 22:22:55 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-21 22:22:55 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-21 22:22:55 [main] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-21 22:22:55 [main] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 22:22:56 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 22:22:56 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : Surefire test
+2025-03-21 22:26:50 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : Surefire test
+2025-03-21 22:26:54 [main] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 22:26:54 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 22:26:56 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 22:26:56 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 22:26:56 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-21 22:26:56 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : SwagLabs
+2025-03-21 22:26:56 [main] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 22:26:57 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 22:26:59 [main] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 22:26:59 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 22:27:00 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 22:27:00 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 22:27:00 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-21 22:27:00 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-21 22:27:00 [main] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-21 22:27:00 [main] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 22:27:01 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 22:27:01 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : Surefire test
+2025-03-21 22:32:02 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : Surefire test
+2025-03-21 22:32:10 [main] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 22:32:10 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 22:32:11 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 22:32:11 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 22:32:11 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-21 22:32:11 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : SwagLabs
+2025-03-21 22:32:11 [main] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 22:32:12 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 22:32:14 [main] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 22:32:14 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 22:32:15 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 22:32:15 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 22:32:15 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-21 22:32:15 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-21 22:32:15 [main] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-21 22:32:15 [main] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 22:32:15 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 22:32:16 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : Surefire test
+2025-03-21 22:34:00 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : Surefire test
+2025-03-21 22:34:06 [main] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 22:34:06 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 22:34:07 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 22:34:07 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 22:34:07 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-21 22:34:07 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : SwagLabs
+2025-03-21 22:34:08 [main] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-21 22:34:09 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 22:34:11 [main] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-21 22:34:11 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-21 22:34:12 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-21 22:34:12 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 22:34:12 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-21 22:34:12 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-21 22:34:12 [main] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-21 22:34:12 [main] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-21 22:34:12 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-21 22:34:12 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : Surefire test
+2025-03-22 14:08:43 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : ChromeTest
+2025-03-22 14:08:51 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-22 14:08:51 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:08:51 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:08:51 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:08:53 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-22 14:08:53 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:08:53 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:08:54 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:08:54 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : ChromeTest
+2025-03-22 14:08:55 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : FirefoxTest
+2025-03-22 14:09:07 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-22 14:09:07 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:09:07 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:09:08 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:09:18 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-22 14:09:18 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:09:19 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:09:19 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:09:19 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : FirefoxTest
+2025-03-22 14:09:19 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : EdgeTest
+2025-03-22 14:09:37 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-22 14:09:38 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:09:38 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:09:38 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:09:43 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-22 14:09:43 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:09:43 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:09:43 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test skipp : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:09:43 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : EdgeTest
+2025-03-22 14:14:08 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : ChromeTest
+2025-03-22 14:14:15 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-22 14:14:15 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:14:16 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:14:16 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:14:16 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:14:16 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:14:16 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-22 14:14:16 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:14:17 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:14:19 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-22 14:14:19 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:14:20 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:14:20 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:14:20 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-22 14:14:20 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-22 14:14:20 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-22 14:14:20 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:14:20 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:14:20 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : ChromeTest
+2025-03-22 14:14:21 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : FirefoxTest
+2025-03-22 14:14:30 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-22 14:14:30 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:14:32 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:14:32 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:14:32 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:14:32 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:14:32 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-22 14:14:32 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:14:34 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:14:43 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-22 14:14:43 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:14:45 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:14:45 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:14:45 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-22 14:14:45 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-22 14:14:45 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-22 14:14:45 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:14:48 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:14:48 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : FirefoxTest
+2025-03-22 14:14:48 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : EdgeTest
+2025-03-22 14:14:53 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-22 14:14:53 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:14:54 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:14:54 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:14:54 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:14:54 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:14:54 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-22 14:14:54 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:14:55 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:14:59 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-22 14:14:59 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:15:00 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:15:00 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:15:00 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-22 14:15:00 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-22 14:15:00 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-22 14:15:00 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:15:01 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:15:01 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : EdgeTest
+2025-03-22 14:18:06 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : Surefire test
+2025-03-22 14:18:13 [main] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-22 14:18:13 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:18:13 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:18:13 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:18:13 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-22 14:18:13 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-22 14:18:13 [main] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-22 14:18:13 [main] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:18:14 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:18:16 [main] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-22 14:18:16 [main] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:18:17 [main] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:18:17 [main] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:18:17 [main] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:18:17 [main] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:18:17 [main] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-22 14:18:17 [main] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:18:17 [main] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:18:17 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : Surefire test
+2025-03-22 14:25:05 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : ChromeTest
+2025-03-22 14:25:13 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-22 14:25:13 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:25:14 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:25:14 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:25:14 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:25:14 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:25:14 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-22 14:25:14 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:25:14 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:25:17 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-22 14:25:17 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:25:18 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:25:18 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:25:18 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-22 14:25:18 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-22 14:25:18 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-22 14:25:18 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:25:18 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:25:18 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : ChromeTest
+2025-03-22 14:25:19 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : FirefoxTest
+2025-03-22 14:25:29 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-22 14:25:29 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:25:31 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:25:31 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:25:31 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:25:31 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:25:31 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-22 14:25:31 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:25:33 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:25:43 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-22 14:25:43 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:25:44 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:25:44 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:25:44 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-22 14:25:44 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-22 14:25:44 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-22 14:25:44 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:25:47 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:25:47 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : FirefoxTest
+2025-03-22 14:25:47 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : EdgeTest
+2025-03-22 14:25:53 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-22 14:25:53 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:25:54 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:25:54 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:25:54 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:25:54 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:25:54 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-22 14:25:54 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:25:55 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:26:00 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-22 14:26:00 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:26:01 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:26:01 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:26:01 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-22 14:26:01 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-22 14:26:01 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-22 14:26:01 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:26:01 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:26:01 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : EdgeTest
+2025-03-22 14:48:19 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : ChromeTest
+2025-03-22 14:48:26 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-22 14:48:26 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:48:27 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:48:27 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:48:27 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:48:27 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:48:27 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-22 14:48:27 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:48:28 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:48:30 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-22 14:48:30 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:48:31 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:48:31 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:48:31 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-22 14:48:31 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-22 14:48:31 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-22 14:48:31 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:48:32 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:48:32 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : ChromeTest
+2025-03-22 14:48:33 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : FirefoxTest
+2025-03-22 14:48:43 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-22 14:48:43 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:48:44 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:48:44 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:48:44 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:48:44 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:48:44 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-22 14:48:44 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:48:46 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:48:56 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-22 14:48:56 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:48:57 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:48:57 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:48:57 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-22 14:48:57 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-22 14:48:57 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-22 14:48:57 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:49:00 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:49:00 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : FirefoxTest
+2025-03-22 14:49:00 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : EdgeTest
+2025-03-22 14:49:05 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-22 14:49:05 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:49:07 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:49:07 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:49:07 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:49:07 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:49:07 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-22 14:49:07 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:49:07 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:49:12 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-22 14:49:12 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:49:13 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:49:13 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:49:13 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-22 14:49:13 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-22 14:49:13 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-22 14:49:13 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:49:13 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:49:13 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : EdgeTest
+2025-03-22 14:57:25 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : ChromeTest
+2025-03-22 14:57:31 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-22 14:57:31 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:57:32 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:57:32 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:57:32 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:57:32 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:57:32 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-22 14:57:32 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:57:32 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:57:34 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-22 14:57:34 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:57:36 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:57:36 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:57:36 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-22 14:57:36 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-22 14:57:36 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-22 14:57:36 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:57:36 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:57:36 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : ChromeTest
+2025-03-22 14:57:37 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : FirefoxTest
+2025-03-22 14:57:46 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-22 14:57:46 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:57:48 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:57:48 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:57:48 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:57:48 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:57:48 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-22 14:57:48 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:57:50 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:57:59 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-22 14:57:59 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:58:01 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:58:01 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:58:01 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-22 14:58:01 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-22 14:58:01 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-22 14:58:01 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:58:03 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:58:03 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : FirefoxTest
+2025-03-22 14:58:04 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : EdgeTest
+2025-03-22 14:58:08 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-22 14:58:09 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:58:10 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:58:10 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:58:10 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:58:10 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-22 14:58:10 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-22 14:58:10 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 14:58:10 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:58:15 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-22 14:58:15 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 14:58:16 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 14:58:16 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:58:16 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-22 14:58:16 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-22 14:58:16 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-22 14:58:16 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 14:58:16 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 14:58:16 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : EdgeTest
+2025-03-22 15:03:05 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : ChromeTest
+2025-03-22 15:03:11 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-22 15:03:11 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:03:12 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:03:12 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:03:12 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:03:12 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 15:03:14 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-22 15:03:15 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:03:15 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:03:15 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:03:15 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:03:16 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 15:03:16 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : ChromeTest
+2025-03-22 15:03:17 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : FirefoxTest
+2025-03-22 15:03:26 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-22 15:03:26 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:03:27 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:03:27 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:03:27 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:03:30 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 15:03:39 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-22 15:03:39 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:03:41 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:03:41 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:03:41 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:03:43 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 15:03:43 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : FirefoxTest
+2025-03-22 15:03:44 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : EdgeTest
+2025-03-22 15:03:48 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-22 15:03:48 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:03:49 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:03:49 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:03:49 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:03:50 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 15:03:54 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-22 15:03:54 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:03:56 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:03:56 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:03:56 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:03:56 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 15:03:56 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : EdgeTest
+2025-03-22 15:07:20 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : ChromeTest
+2025-03-22 15:07:26 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-22 15:07:26 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:07:27 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:07:27 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:07:27 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-22 15:07:27 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-22 15:07:27 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-22 15:07:27 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:07:27 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 15:07:29 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-22 15:07:29 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:07:30 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:07:30 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:07:30 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-22 15:07:30 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-22 15:07:30 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-22 15:07:30 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:07:30 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 15:07:30 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : ChromeTest
+2025-03-22 15:07:31 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : FirefoxTest
+2025-03-22 15:07:39 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-22 15:07:39 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:07:41 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:07:41 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:07:41 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-22 15:07:41 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-22 15:07:41 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-22 15:07:41 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:07:43 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 15:07:53 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-22 15:07:53 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:07:54 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:07:54 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:07:54 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-22 15:07:54 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-22 15:07:54 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-22 15:07:54 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:07:57 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 15:07:57 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : FirefoxTest
+2025-03-22 15:07:57 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : EdgeTest
+2025-03-22 15:08:02 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-22 15:08:02 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:08:03 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:08:03 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:08:03 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-22 15:08:03 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-22 15:08:03 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-22 15:08:03 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:08:03 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 15:08:08 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-22 15:08:08 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:08:09 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:08:09 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:08:09 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-22 15:08:09 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-22 15:08:09 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-22 15:08:09 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:08:10 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 15:08:10 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : EdgeTest
+2025-03-22 15:13:12 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : ChromeTest
+2025-03-22 15:13:21 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-22 15:13:21 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-22 15:13:22 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:13:22 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:13:23 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:13:23 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:13:23 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:13:23 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:13:23 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-22 15:13:23 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-22 15:13:23 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-22 15:13:23 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:13:23 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-22 15:13:23 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-22 15:13:23 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-22 15:13:23 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:13:23 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:13:23 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:13:24 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 15:13:24 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : ChromeTest
+2025-03-22 15:13:25 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : FirefoxTest
+2025-03-22 15:13:38 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-22 15:13:38 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-22 15:13:38 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:13:38 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:13:40 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:13:40 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:13:41 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:13:41 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:13:41 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-22 15:13:41 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-22 15:13:41 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-22 15:13:41 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:13:41 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:13:41 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-22 15:13:41 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-22 15:13:41 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-22 15:13:41 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:13:41 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:13:43 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 15:13:43 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : FirefoxTest
+2025-03-22 15:13:44 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : EdgeTest
+2025-03-22 15:13:51 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-22 15:13:51 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:13:51 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-22 15:13:52 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:13:53 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:13:53 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:13:53 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-22 15:13:53 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-22 15:13:53 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-22 15:13:53 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:13:53 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:13:53 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:13:53 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:13:56 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:13:56 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:13:56 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 15:13:56 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : EdgeTest
+2025-03-22 15:16:02 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : ChromeTest
+2025-03-22 15:16:09 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-22 15:16:09 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Chrome browser opened
+2025-03-22 15:16:09 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:16:09 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:16:10 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:16:10 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:16:11 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:16:11 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:16:11 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-22 15:16:11 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-22 15:16:11 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-22 15:16:11 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:16:11 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual login page url : https://www.saucedemo.com/v1/
+2025-03-22 15:16:11 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Expected login page url : https://www.saucedemo.com/v1/
+2025-03-22 15:16:11 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page url is same
+2025-03-22 15:16:11 [TestNG-test=ChromeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:16:13 [TestNG-test=ChromeTest-2] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 15:16:13 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : ChromeTest
+2025-03-22 15:16:14 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : FirefoxTest
+2025-03-22 15:16:29 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-22 15:16:29 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:16:30 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - firefox browser opened
+2025-03-22 15:16:30 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:16:32 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:16:32 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:16:32 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-22 15:16:32 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-22 15:16:32 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-22 15:16:32 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:16:33 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:16:33 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:16:36 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:16:36 [TestNG-test=FirefoxTest-2] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 15:16:38 [TestNG-test=FirefoxTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 15:16:38 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : FirefoxTest
+2025-03-22 15:16:38 [main] INFO  com.SouceDemo.BasePackage.Base - Execution started : EdgeTest
+2025-03-22 15:16:45 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-22 15:16:45 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:16:45 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - edge browser opened
+2025-03-22 15:16:46 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Crome browser maximised
+2025-03-22 15:16:48 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:16:48 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:16:48 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Actual login page title : Swag Labs
+2025-03-22 15:16:48 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Expected login page title : Swag Labs
+2025-03-22 15:16:48 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Actual and expected login page title is same
+2025-03-22 15:16:48 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Test Pass : testCase001_VerifyPageTitleOfTheLoginPage
+2025-03-22 15:16:48 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - User navigated to the url
+2025-03-22 15:16:48 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test start : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:16:50 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Test Fail : testCase002_VerifyTheCurrentUrlOfTheLoginPage
+2025-03-22 15:16:51 [TestNG-test=EdgeTest-2] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 15:16:51 [TestNG-test=EdgeTest-1] INFO  com.SouceDemo.BasePackage.Base - Browser closed
+2025-03-22 15:16:51 [main] INFO  com.SouceDemo.BasePackage.Base - Execution Finished : EdgeTest
